@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cpvpmacros",
+  "version": "1.0.0",
+  "name": "CPVP Macros",
+  "environment": "client",
+  "entrypoints": { "client": ["cpvp.CpvpClient"] },
+  "depends": { "minecraft": "1.21", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
